@@ -4,9 +4,11 @@ Pineapple Beaches Live (currently offline)
 Find the perfect beach and view what others think of a particular spot.
 
 ### Functionality and MVP
-Google Maps
-Weather Data
-Beaches Reviews
+User Authentication,
+Beaches Reviews,
+Search by tags: Location, Crowd, Temperature,
+Likes,
+Follows
 
 ### Technologies and Technical Challenges
 Google Maps API, React/Redux, MongoDB, Express, Node.js.
